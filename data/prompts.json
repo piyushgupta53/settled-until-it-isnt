@@ -1,0 +1,18 @@
+{
+  "generation": {
+    "models": ["deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B", "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"],
+    "prompt": "each problem's question text wrapped with tokenizer.apply_chat_template([{role: user, content: question}], add_generation_prompt=True)",
+    "sampling": {"temperature": 0.6, "top_p": 0.95, "max_new_tokens": 1536, "traces_per_problem": 2, "seed": 0}
+  },
+  "forced_answer_suffixes": {
+    "acr": "\n</think>\n\nThe final answer is \\boxed{",
+    "deer": "\n</think>\n\nFinal Answer: \\boxed{",
+    "dynasor": "\nOh, I suddenly got the answer to the whole problem.\n</think>\n\nThe answer is \\boxed{"
+  },
+  "forced_answer_decoding": {"strategy": "greedy", "max_new_tokens": 14, "answer_parse": "text before first '}'"},
+  "problems": {
+    "gsm8k": "openai/gsm8k test split, first 300",
+    "math500": "HuggingFaceH4/MATH-500 test split, first 100",
+    "pid_mapping": "pid 0-299 = gsm8k in order, pid 300-399 = math500 in order"
+  }
+}

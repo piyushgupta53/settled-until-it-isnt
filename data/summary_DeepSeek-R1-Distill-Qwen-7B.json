@@ -1,0 +1,15 @@
+{
+ "model": "DeepSeek-R1-Distill-Qwen-7B",
+ "n_valid_traces": 580,
+ "hold_rate": 0.502,
+ "flip_classes": {
+  "inert": 251,
+  "lateral": 145,
+  "productive": 79,
+  "harmful": 25
+ },
+ "median_theater_frac": 0.4975,
+ "best_probe_auroc": 0.827,
+ "best_behavioral_auroc": 0.959,
+ "disagreement_flip_auroc": 0.7500925503936894
+}
